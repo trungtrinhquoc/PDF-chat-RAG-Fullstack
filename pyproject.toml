@@ -1,0 +1,35 @@
+[tool.poetry]
+name = "164-rag-for-pdfs-v2"
+version = "0.1.0"
+description = ""
+authors = ["Trun Trịnh <trinhquoctrung10504@gmail.com>"]
+readme = "README.md"
+packages = [
+    { include = "app" },
+]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.12"
+uvicorn = "^0.23.2"
+langserve = {extras = ["server"], version = ">=0.0.30"}
+tqdm = "^4.66.2"
+unstructured = {extras = ["all-docs"], version = "*"}
+python-dotenv = "^1.0.1"
+tiktoken = "^0.6.0"
+psycopg = "^3.1.18"
+pgvector = "^0.2.5"
+typing-extensions = "^4.15.0"
+langchain-text-splitters = "^1.0.0"
+langchain-experimental = "*"
+langchain-google-genai = "^3.0.0"
+psycopg2-binary = "^2.9.11"
+langchain-community = "^0.4.1"
+asyncpg = "^0.30.0"
+
+
+[tool.poetry.group.dev.dependencies]
+langchain-cli = ">=0.0.15"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
